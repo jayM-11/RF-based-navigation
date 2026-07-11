@@ -1,0 +1,9 @@
+# standard
+.DS_Store
+
+# IDEs and Code Editors
+.vscode/*
+
+# slide information 
+slide.pdf
+slide-link.txt
